@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/viewer.css
+!/app.js
+!/house-config.json
+!/models.json
+!/collision.glb
+!/models/
+!/models/*.dat
+!/lib/
+!/lib/*.js
+!/lib/LICENSE
+!/THIRD-PARTY-NOTICES.txt
+
