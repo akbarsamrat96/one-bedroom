@@ -1,0 +1,116 @@
+{
+  "mobile": {
+    "parts": [
+      {
+        "url": "models/mobile0.dat",
+        "bytes": 32255717,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/mobile1.dat",
+        "bytes": 5302054,
+        "decoded": 8957400
+      }
+    ],
+    "sha256": "66f09d9ec42bdff83fc0fbf0ee8e45d3325074c88d68ebf417751c695622789d",
+    "bytes": 59289048,
+    "transfer": 37557771,
+    "triangles": 1719444,
+    "meshes": 2293,
+    "materials": 289,
+    "textures": 91,
+    "maxTexture": 512,
+    "above1K": 0
+  },
+  "high": {
+    "parts": [
+      {
+        "url": "models/high0.dat",
+        "bytes": 31589090,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/high1.dat",
+        "bytes": 26609962,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/high2.dat",
+        "bytes": 29682186,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/high3.dat",
+        "bytes": 19868292,
+        "decoded": 40225860
+      }
+    ],
+    "sha256": "51931dea08ace2db1bf943880df499841257bc0b9210cc056383775c3244319c",
+    "bytes": 191220804,
+    "transfer": 107749530,
+    "triangles": 4398724,
+    "meshes": 2293,
+    "materials": 289,
+    "textures": 91,
+    "maxTexture": 1024,
+    "above1K": 0
+  },
+  "ultra": {
+    "parts": [
+      {
+        "url": "models/ultra0.dat",
+        "bytes": 35821248,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra1.dat",
+        "bytes": 32174367,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra2.dat",
+        "bytes": 33773380,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra3.dat",
+        "bytes": 32374359,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra4.dat",
+        "bytes": 32548462,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra5.dat",
+        "bytes": 27168073,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra6.dat",
+        "bytes": 37610655,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra7.dat",
+        "bytes": 22624884,
+        "decoded": 50331648
+      },
+      {
+        "url": "models/ultra8.dat",
+        "bytes": 7978165,
+        "decoded": 13769656
+      }
+    ],
+    "sha256": "59f65cbb1c144389cee79987de3895b831cf9cb71f55768405c5e835edf71b7c",
+    "bytes": 416422840,
+    "transfer": 262073593,
+    "triangles": 10820148,
+    "meshes": 2293,
+    "materials": 289,
+    "textures": 91,
+    "maxTexture": 3927,
+    "above1K": 55
+  }
+}

@@ -1,0 +1,981 @@
+{
+  "status": "Measured floor surfaces with approximate open-plan zoning and provisional spawn points",
+  "units": "metres",
+  "axis": "Three.js Y up. MAX (x,y,z) inches maps to 0.0254*(x,z,-y)",
+  "floorElevation": 0,
+  "ceilingHeight": 3.048,
+  "rooms": [
+    {
+      "id": "entrance_lobby",
+      "status": "survey",
+      "width": 1.524,
+      "depth": 3.1623,
+      "boundaryXZ": [
+        [
+          0.432491,
+          -8.286115
+        ],
+        [
+          1.956491,
+          -8.286115
+        ],
+        [
+          1.956491,
+          -11.448415
+        ],
+        [
+          0.432491,
+          -11.448415
+        ]
+      ],
+      "name": "Entry lobby",
+      "finish": "Light flooring and decorative wall panels",
+      "drawingDimensions": "4\u203210\u2033 wide",
+      "walkPose": [
+        1.09,
+        1.5,
+        -11.13,
+        0.05,
+        1
+      ],
+      "level": "apartment",
+      "areaM2": 4.8193
+    },
+    {
+      "id": "bathroom",
+      "status": "survey",
+      "width": 1.790695,
+      "depth": 3.048,
+      "boundaryXZ": [
+        [
+          2.070791,
+          -8.400415
+        ],
+        [
+          3.861486,
+          -8.400415
+        ],
+        [
+          3.861486,
+          -11.448415
+        ],
+        [
+          2.070791,
+          -11.448415
+        ]
+      ],
+      "name": "Bathroom",
+      "finish": "Beige tiles, glass partition and white vanity",
+      "drawingDimensions": "5\u20320\u2033 \u00d7 10\u20320\u2033",
+      "walkPose": [
+        2.45,
+        1.31,
+        -8.55,
+        0.5,
+        -0.87
+      ],
+      "level": "apartment",
+      "areaM2": 5.458
+    },
+    {
+      "id": "bedroom",
+      "status": "survey",
+      "width": 3.428995,
+      "depth": 3.657592,
+      "boundaryXZ": [
+        [
+          0.432491,
+          -0.628023
+        ],
+        [
+          3.861486,
+          -0.628023
+        ],
+        [
+          3.861486,
+          -4.285615
+        ],
+        [
+          0.432491,
+          -4.285615
+        ]
+      ],
+      "name": "Bedroom",
+      "finish": "Tufted bed, marble panels, walnut and warm metallic accents",
+      "drawingDimensions": "10\u20323\u2033 \u00d7 12\u20320\u2033",
+      "walkPose": [
+        0.67,
+        1.45,
+        -2.45,
+        1,
+        0
+      ],
+      "level": "apartment",
+      "areaM2": 12.5419
+    },
+    {
+      "id": "lounge",
+      "status": "open-plan zoning estimate",
+      "width": 3.428995,
+      "depth": 2.667,
+      "boundaryXZ": [
+        [
+          0.432491,
+          -4.399915
+        ],
+        [
+          3.861486,
+          -4.399915
+        ],
+        [
+          3.861486,
+          -7.066915
+        ],
+        [
+          0.432491,
+          -7.066915
+        ]
+      ],
+      "name": "Lounge",
+      "finish": "Black marble, walnut, warm metallic accents and upholstered seating",
+      "drawingDimensions": "10\u20323\u2033 \u00d7 12\u20329\u2033 (combined lounge/kitchen)",
+      "walkPose": [
+        1.05,
+        1.44,
+        -7.77,
+        0.55,
+        0.84
+      ],
+      "level": "apartment",
+      "areaM2": 9.1451
+    },
+    {
+      "id": "kitchen",
+      "status": "open-plan zoning estimate",
+      "width": 3.428995,
+      "depth": 1.2192,
+      "boundaryXZ": [
+        [
+          0.432491,
+          -7.066915
+        ],
+        [
+          3.861486,
+          -7.066915
+        ],
+        [
+          3.861486,
+          -8.286115
+        ],
+        [
+          0.432491,
+          -8.286115
+        ]
+      ],
+      "name": "Kitchen",
+      "finish": "Light cabinetry, dark worktop and metallic hardware",
+      "drawingDimensions": "10\u20323\u2033 \u00d7 12\u20329\u2033 (combined lounge/kitchen)",
+      "walkPose": [
+        1.06,
+        1.46,
+        -5.12,
+        0.56,
+        -0.83
+      ],
+      "level": "apartment",
+      "areaM2": 4.1806
+    },
+    {
+      "id": "balcony",
+      "status": "Measured balcony slab 100358",
+      "width": 3.51586546,
+      "depth": 1.524,
+      "boundaryXZ": [
+        [
+          0.45318933999999994,
+          1.01027738
+        ],
+        [
+          3.9690548,
+          1.01027738
+        ],
+        [
+          3.9690548,
+          -0.51372262
+        ],
+        [
+          0.45318933999999994,
+          -0.51372262
+        ]
+      ],
+      "floorElevation": -0.00635,
+      "name": "Balcony",
+      "finish": "Decking, seating, plants and railing",
+      "drawingDimensions": "3\u20326\u2033 deep (bedroom balcony)",
+      "walkPose": [
+        0.68,
+        1.55,
+        0.43,
+        1,
+        0
+      ],
+      "level": "apartment",
+      "areaM2": 5.3582
+    }
+  ],
+  "doors": [
+    {
+      "id": "entry",
+      "start": [
+        0.546791,
+        0,
+        -11.505565
+      ],
+      "end": [
+        1.613591,
+        0,
+        -11.505565
+      ],
+      "width": 1.0668,
+      "height": 2.2098,
+      "type": "rough opening"
+    },
+    {
+      "id": "bedroom",
+      "start": [
+        0.546791,
+        0,
+        -4.342765
+      ],
+      "end": [
+        1.613591,
+        0,
+        -4.342765
+      ],
+      "width": 1.0668,
+      "height": 2.2098,
+      "type": "rough opening"
+    },
+    {
+      "id": "bathroom",
+      "start": [
+        2.013641,
+        0,
+        -8.509457
+      ],
+      "end": [
+        2.013641,
+        0,
+        -9.274302
+      ],
+      "width": 0.764845,
+      "height": 2.2098,
+      "type": "rough opening"
+    }
+  ],
+  "cameraViewpoints": [
+    {
+      "name": "01 | Isometric",
+      "position": [
+        15.2183592,
+        15.0927308,
+        7.5515723999999995
+      ],
+      "up": [
+        -0.404502,
+        0.802787,
+        -0.438077
+      ],
+      "forward": [
+        -0.544604,
+        -0.596266,
+        -0.589808
+      ],
+      "horizontalFovDegrees": 43.0
+    },
+    {
+      "name": "02 | Elevated",
+      "position": [
+        8.509,
+        18.288,
+        8.2804
+      ],
+      "up": [
+        -0.301039,
+        0.672165,
+        -0.676439
+      ],
+      "forward": [
+        -0.273295,
+        -0.740401,
+        -0.614097
+      ],
+      "horizontalFovDegrees": 46.0
+    },
+    {
+      "name": "03 | Entry",
+      "position": [
+        1.0668,
+        1.524,
+        -11.2776
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.0542677,
+        -0.0,
+        0.998526
+      ],
+      "horizontalFovDegrees": 69.0
+    },
+    {
+      "name": "04 | Lounge",
+      "position": [
+        1.016,
+        1.397,
+        -7.874
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.612329,
+        -0.0,
+        0.790603
+      ],
+      "horizontalFovDegrees": 72.0
+    },
+    {
+      "name": "05 | Media",
+      "position": [
+        2.9341318,
+        1.16675916,
+        -7.229373399999999
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        -0.850069,
+        -0.0,
+        0.526671
+      ],
+      "horizontalFovDegrees": 73.0
+    },
+    {
+      "name": "06 | Kitchen",
+      "position": [
+        1.2191999999999998,
+        1.4986,
+        -4.9022
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.478852,
+        -0.0,
+        -0.877896
+      ],
+      "horizontalFovDegrees": 66.0
+    },
+    {
+      "name": "07 | Kitchen detail",
+      "position": [
+        0.7874,
+        1.4478,
+        -8.102599999999999
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.978181,
+        -0.0,
+        0.207755
+      ],
+      "horizontalFovDegrees": 68.0
+    },
+    {
+      "name": "08 | Bedroom",
+      "position": [
+        -3.034411,
+        1.5748,
+        -2.340483
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "horizontalFovDegrees": 47.4
+    },
+    {
+      "name": "09 | Wardrobe",
+      "position": [
+        0.9144,
+        1.397,
+        -1.016
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.56495,
+        -0.0,
+        -0.825125
+      ],
+      "horizontalFovDegrees": 71.0
+    },
+    {
+      "name": "10 | Vanity",
+      "position": [
+        2.2098,
+        1.4478,
+        -9.982199999999999
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.79315,
+        -0.0,
+        0.609026
+      ],
+      "horizontalFovDegrees": 75.0
+    },
+    {
+      "name": "11 | Shower",
+      "position": [
+        2.2605999999999997,
+        1.4223999999999999,
+        -8.7376
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.303204,
+        -0.0,
+        -0.952926
+      ],
+      "horizontalFovDegrees": 72.0
+    },
+    {
+      "name": "12 | Bedroom window",
+      "position": [
+        1.91565022,
+        1.3433425,
+        -3.5351466
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.1728,
+        -0.0,
+        0.984957
+      ],
+      "horizontalFovDegrees": 77.0
+    },
+    {
+      "name": "13 | Bedroom Media Wall",
+      "position": [
+        4.9276,
+        1.524,
+        -2.5433019999999997
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "horizontalFovDegrees": 67.0
+    },
+    {
+      "name": "14 | Lounge Media Wall to Lobby",
+      "position": [
+        2.6923999999999997,
+        1.4223999999999999,
+        -3.429
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        -0.425472,
+        -0.0,
+        -0.904972
+      ],
+      "horizontalFovDegrees": 78.0
+    },
+    {
+      "name": "15 | Lounge Sofas",
+      "position": [
+        1.016,
+        1.4223999999999999,
+        -8.331199999999999
+      ],
+      "up": [
+        0.00834177,
+        0.999881,
+        0.0129893
+      ],
+      "forward": [
+        0.540303,
+        -0.0154372,
+        0.841329
+      ],
+      "horizontalFovDegrees": 80.0
+    },
+    {
+      "name": "16 | Bathroom",
+      "position": [
+        2.6416,
+        1.1683999999999999,
+        -8.41756
+      ],
+      "up": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "forward": [
+        0.390731,
+        -0.0,
+        -0.920505
+      ],
+      "horizontalFovDegrees": 100.0
+    },
+    {
+      "name": "17 | Perspective 1 - Media walls",
+      "position": [
+        15.144242,
+        20.329652,
+        -5.182742999999999
+      ],
+      "up": [
+        -0.819152,
+        0.573577,
+        1.33457e-07
+      ],
+      "forward": [
+        -0.573577,
+        -0.819152,
+        0.0
+      ],
+      "horizontalFovDegrees": 38.3139
+    },
+    {
+      "name": "18 | Perspective 2 - Bed and seating",
+      "position": [
+        -10.9656626,
+        20.249819799999997,
+        -5.1815999999999995
+      ],
+      "up": [
+        0.819152,
+        0.573577,
+        1.50551e-07
+      ],
+      "forward": [
+        0.573577,
+        -0.819152,
+        0.0
+      ],
+      "horizontalFovDegrees": 38.3139
+    },
+    {
+      "name": "19 | Apartment plan",
+      "position": [
+        2.15265,
+        21.59,
+        -5.0927
+      ],
+      "up": [
+        1.0,
+        0.0,
+        1.62921e-07
+      ],
+      "forward": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "horizontalFovDegrees": 39.2282,
+      "projection": "orthographic",
+      "width": 15.387675599999998
+    }
+  ],
+  "spawnPositions": [
+    {
+      "id": "entrance_lobby",
+      "position": [
+        1.1176,
+        1.6002,
+        -11.1252
+      ],
+      "status": "candidate, furniture clearance unverified"
+    },
+    {
+      "id": "bathroom",
+      "position": [
+        2.4892,
+        1.6002,
+        -8.89
+      ],
+      "status": "candidate, furniture clearance unverified"
+    },
+    {
+      "id": "lounge",
+      "position": [
+        1.2954,
+        1.6002,
+        -5.2832
+      ],
+      "status": "candidate, furniture clearance unverified"
+    }
+  ],
+  "collision": {
+    "file": "collision.glb",
+    "boxes": [
+      {
+        "name": "west",
+        "mesh": 0,
+        "translation": [
+          0.375341,
+          1.524,
+          -6.038219
+        ],
+        "scale": [
+          0.1143,
+          3.048,
+          11.048992
+        ]
+      },
+      {
+        "name": "east",
+        "mesh": 0,
+        "translation": [
+          3.918636,
+          1.524,
+          -6.038219
+        ],
+        "scale": [
+          0.1143,
+          3.048,
+          11.048992
+        ]
+      },
+      {
+        "name": "north west",
+        "mesh": 0,
+        "translation": [
+          0.489641,
+          1.524,
+          -11.505565
+        ],
+        "scale": [
+          0.1143,
+          3.048,
+          0.1143
+        ]
+      },
+      {
+        "name": "north east",
+        "mesh": 0,
+        "translation": [
+          2.737538,
+          1.524,
+          -11.505565
+        ],
+        "scale": [
+          2.247895,
+          3.048,
+          0.1143
+        ]
+      },
+      {
+        "name": "bed west",
+        "mesh": 0,
+        "translation": [
+          0.489641,
+          1.524,
+          -4.342765
+        ],
+        "scale": [
+          0.1143,
+          3.048,
+          0.1143
+        ]
+      },
+      {
+        "name": "bed east",
+        "mesh": 0,
+        "translation": [
+          2.737538,
+          1.524,
+          -4.342765
+        ],
+        "scale": [
+          2.247895,
+          3.048,
+          0.1143
+        ]
+      },
+      {
+        "name": "bath south",
+        "mesh": 0,
+        "translation": [
+          2.908988,
+          1.524,
+          -8.343265
+        ],
+        "scale": [
+          1.904995,
+          3.048,
+          0.1143
+        ]
+      },
+      {
+        "name": "bath return",
+        "mesh": 0,
+        "translation": [
+          2.013641,
+          1.524,
+          -8.454936
+        ],
+        "scale": [
+          0.1143,
+          3.048,
+          0.109042
+        ]
+      },
+      {
+        "name": "bath west",
+        "mesh": 0,
+        "translation": [
+          2.013641,
+          1.524,
+          -10.361358
+        ],
+        "scale": [
+          0.1143,
+          3.048,
+          2.174113
+        ]
+      },
+      {
+        "name": "glazing",
+        "mesh": 0,
+        "translation": [
+          2.146988,
+          1.524,
+          -0.570873
+        ],
+        "scale": [
+          3.428995,
+          3.048,
+          0.1143
+        ]
+      },
+      {
+        "name": "fixed shower glass",
+        "mesh": 0,
+        "translation": [
+          3.347466,
+          1.180592,
+          -10.227818
+        ],
+        "scale": [
+          1.02616,
+          2.361184,
+          0.011125
+        ]
+      },
+      {
+        "name": "entry header",
+        "mesh": 0,
+        "translation": [
+          1.080191,
+          2.6289,
+          -11.505565
+        ],
+        "scale": [
+          1.0668,
+          0.8382,
+          0.1143
+        ]
+      },
+      {
+        "name": "bedroom header",
+        "mesh": 0,
+        "translation": [
+          1.080191,
+          2.6289,
+          -4.342765
+        ],
+        "scale": [
+          1.0668,
+          0.8382,
+          0.1143
+        ]
+      },
+      {
+        "name": "bathroom header",
+        "mesh": 0,
+        "translation": [
+          2.013641,
+          2.6289,
+          -8.89188
+        ],
+        "scale": [
+          0.1143,
+          0.8382,
+          0.764845
+        ]
+      }
+    ],
+    "scope": "Static wall and glass proxies only. Doorways open. No floor, moving leaves, furnishings or balcony guards."
+  },
+  "groups": [
+    "balcony",
+    "bathroom",
+    "bedroom",
+    "ceilings",
+    "doors",
+    "entrance_lobby",
+    "floors",
+    "furniture",
+    "kitchen",
+    "lighting",
+    "lounge",
+    "walls",
+    "windows"
+  ],
+  "models": {
+    "manifest": "models.json",
+    "tiers": [
+      "mobile",
+      "high",
+      "ultra"
+    ]
+  },
+  "floorHeight": 3.048,
+  "floorHeightMeaning": "Nominal finished floor to ceiling. Structural wall tops extend higher.",
+  "grouping": "Room then category. Shared elements assigned by centre. Categories repeat within rooms.",
+  "groupTree": {
+    "lounge": [
+      "walls",
+      "floors",
+      "ceilings",
+      "lighting",
+      "furniture",
+      "doors"
+    ],
+    "bedroom": [
+      "windows",
+      "walls",
+      "floors",
+      "furniture",
+      "lighting",
+      "doors",
+      "ceilings"
+    ],
+    "entrance_lobby": [
+      "walls",
+      "floors",
+      "furniture",
+      "lighting",
+      "ceilings",
+      "doors"
+    ],
+    "bathroom": [
+      "walls",
+      "floors",
+      "furniture",
+      "lighting",
+      "ceilings",
+      "doors",
+      "windows"
+    ],
+    "kitchen": [
+      "furniture",
+      "floors",
+      "lighting",
+      "walls"
+    ],
+    "balcony": [
+      "lighting",
+      "furniture",
+      "doors",
+      "floors"
+    ]
+  },
+  "project": {
+    "name": "Martcon \u00b7 One-bedroom apartment",
+    "drawing": "ONE BED BLOCK A.pdf (25 November 2026)",
+    "scheduledAreaSqFt": 614,
+    "geometryStatus": "Original export preserved; dimensions differ from revised drawing. Not construction documentation."
+  },
+  "levels": [
+    {
+      "id": "apartment",
+      "name": "Apartment level",
+      "elevation": 0,
+      "ceilingHeight": 3.048,
+      "rooms": [
+        "entrance_lobby",
+        "bathroom",
+        "bedroom",
+        "lounge",
+        "kitchen",
+        "balcony"
+      ]
+    }
+  ],
+  "viewer": {
+    "roomOrder": [
+      "lounge",
+      "kitchen",
+      "bedroom",
+      "bathroom",
+      "balcony",
+      "entrance_lobby"
+    ],
+    "defaultMode": "dollhouse",
+    "cutHeightM": 1.15,
+    "walkNotes": "Static wall and glass proxy collision only; furniture clearance unverified. Balcony reached using room shortcut. Room zoning and spawn positions provisional."
+  }
+}
